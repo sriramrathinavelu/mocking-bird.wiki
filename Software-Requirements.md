@@ -4,4 +4,6 @@
 
 ###Python Packages
 * django-cassandra
+* scrapy
+* BeautifulSoup
 * simplejson
