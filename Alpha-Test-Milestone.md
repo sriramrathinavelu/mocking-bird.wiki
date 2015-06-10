@@ -24,3 +24,4 @@
 * Framework for holding arbitrary tests
 * Package options for the user
 * Private repository after Beta Release
+* Profile page for Mentors
