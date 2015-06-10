@@ -5,7 +5,7 @@
 * He can have unlimited tests (three questions for each test)
 
 ## Modifications Needed
-* Change to "Quick Test" and "Advanced Test"
+* Change to "Quick Test" and "Advanced Test" (__DONE__)
 * Advanced test page design (parameters: number of questions, start date time and end date time)
 * Prevent database corruptions of any sort
 * Submit test options (Self evaluation / anonymous evaluation / targeted evaluation)
