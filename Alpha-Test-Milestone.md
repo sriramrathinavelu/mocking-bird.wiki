@@ -23,5 +23,5 @@
 * Classification algorithm to customize test in schedule test 
 * Framework for holding arbitrary tests
 * Package options for the user
-* Private repository after Beta Release
+* Private repository after Beta Release (__DONE__)
 * Profile page for Mentors
