@@ -25,3 +25,4 @@
 * Package options for the user
 * Private repository after Beta Release (__DONE__)
 * Profile page for Mentors
+* Prompt for username somehow when a user logs in through facebook
