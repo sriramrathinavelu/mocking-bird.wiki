@@ -1,0 +1,25 @@
+## Aim
+* End user can register and take test.
+* He will have three companies and two positions to choose from.
+* There will be 10 * 6 = 60 questions
+* He can have unlimited tests (three questions for each test)
+
+## Modifications Needed
+* Change to "Quick Test" and "Advanced Test"
+* Advanced test page design (parameters: number of questions, start date time and end date time)
+* Prevent database corruptions of any sort
+* Submit test options (Self evaluation / anonymous evaluation / targeted evaluation)
+* Interface for evaluation
+* Login page for evaluation
+
+## Backlog
+* Brokerage a phone interview
+* Web conf interviews
+* E-mail notifications when a test or result is due/available
+* Get started page
+* Terms and conditions only once to be shown to user
+* Up vote, Down vote and favorite buttons for quick test
+* Labeling for questions.....
+* Classification algorithm to customize test in schedule test 
+* Framework for holding arbitrary tests
+
