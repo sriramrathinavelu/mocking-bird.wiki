@@ -29,3 +29,4 @@
 
 ## Backend Backlog
 * Clean up workspace and options to build css, js and minify images
+* All date time should be stored as UTC in the database
