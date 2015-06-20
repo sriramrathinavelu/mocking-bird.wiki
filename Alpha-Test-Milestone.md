@@ -26,6 +26,7 @@
 * Private repository after Beta Release (__DONE__)
 * Profile page for Mentors
 * Prompt for username somehow when a user logs in through facebook
+* Searching by test name in (history/saved/scheduled)
 
 ## Backend Backlog
 * Clean up workspace and options to build css, js and minify images
