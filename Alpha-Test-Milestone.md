@@ -18,7 +18,7 @@
 * Some page -> Login page -> Sign up page -> login page should redirect to some page again (__DONE__)
 * Retype password 
 * Log out works only in home page (__DONE__)
-* Evaluation pass / fail / submitted badges
+* Evaluation pass / fail / submitted badges (__DONE__)
 
 ## Backlog
 * Brokerage a phone interview
