@@ -7,10 +7,10 @@
 ## Modifications Needed
 * Change to "Quick Test" and "Advanced Test" (__DONE__)
 * Advanced test page design (parameters: number of questions, start date time and end date time) (__DONE__) (Need Comments)
-* Prevent database corruptions of any sort
+* Prevent database corruptions of any sort (__DONE__)
 * Submit test options (Self evaluation / anonymous evaluation / targeted evaluation) (__DONE__)
-* Interface for evaluation
-* Login page for evaluation
+* Interface for evaluation (__DONE__)
+* Login page for evaluation (__DONE__)
 
 ## Post Modifications
 * Sign up page label for wide screens (__DONE__)
