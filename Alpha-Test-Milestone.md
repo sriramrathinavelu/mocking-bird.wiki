@@ -19,6 +19,7 @@
 * Retype password 
 * Log out works only in home page (__DONE__)
 * Evaluation pass / fail / submitted badges (__DONE__)
+* Buttons for clock in advanced test page (__DONE__)
 
 ## Backlog
 * Brokerage a phone interview
