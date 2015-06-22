@@ -12,6 +12,14 @@
 * Interface for evaluation
 * Login page for evaluation
 
+## Post Modifications
+* Sign up page label for wide screens (__DONE__)
+* Sign up redirects to login page with redirection url set (__DONE__)
+* Some page -> Login page -> Sign up page -> login page should redirect to some page again (__DONE__)
+* Retype password 
+* Log out works only in home page (__DONE__)
+* Evaluation pass / fail / submitted badges
+
 ## Backlog
 * Brokerage a phone interview
 * Web conf interviews
