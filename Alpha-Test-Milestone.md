@@ -23,15 +23,11 @@
 * Autocomplete combo box for companies (__DONE__)
 
 ## Backlog
-* Brokerage a phone interview
-* Web conf interviews
 * E-mail notifications when a test or result is due/available
 * Get started page
 * Terms and conditions only once to be shown to user
 * Up vote, Down vote and favorite buttons for quick test (__DONE__)
 * Labeling for questions.....
-* Classification algorithm to customize test in schedule test 
-* Framework for holding arbitrary tests
 * Package options for the user
 * Private repository after Beta Release (__DONE__)
 * Profile page for Mentors
@@ -45,3 +41,9 @@
 ## Backend Backlog
 * Clean up workspace and options to build css, js and minify images
 * All date time should be stored as UTC in the database
+
+## Shelved
+* Brokerage a phone interview
+* Web conf interviews
+* Classification algorithm to customize test in schedule test 
+* Framework for holding arbitrary tests
