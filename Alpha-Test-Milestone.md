@@ -37,6 +37,7 @@
 * Profile page for Mentors
 * Prompt for username somehow when a user logs in through facebook
 * Searching by test name in (history/saved/scheduled)
+* Permissions for Mentors (partly __DONE__. Integration with LinkedIn remains)
 
 ## Backend Backlog
 * Clean up workspace and options to build css, js and minify images
