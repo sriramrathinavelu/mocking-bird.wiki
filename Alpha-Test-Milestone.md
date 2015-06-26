@@ -37,6 +37,8 @@
 * Permissions for Admin Page
 * Moderators audit
 * test defaults at Company/position Level
+* Users can rate mentors
+* Option to evaluate in history page
 
 ## Backend Backlog
 * Clean up workspace and options to build css, js and minify images
