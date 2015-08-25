@@ -7,3 +7,5 @@
 * scrapy
 * BeautifulSoup
 * simplejson
+* django-redis-websockets
+* wsaccess
