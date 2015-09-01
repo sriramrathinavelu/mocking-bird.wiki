@@ -1,5 +1,9 @@
 This covers setting up the workstation for Debian based machine like ubuntu.
 
+## Database
+
+* Apache Cassandra
+
 ## Setting Up Python Components
 
 * Install virtualenv
@@ -64,6 +68,10 @@ sriram@ubuntu:/space/venv$ source bin/activate
 (venv)sriram@ubuntu:/space/venv$ pip install wsaccel
 (venv)sriram@ubuntu:/space/venv$ pip install hiredis
 </pre>
+
+## Others
+
+* Redis
 
 ## Check out the code
 
