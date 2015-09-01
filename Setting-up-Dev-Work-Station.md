@@ -69,6 +69,17 @@ sriram@ubuntu:/space/venv$ source bin/activate
 (venv)sriram@ubuntu:/space/venv$ pip install hiredis
 </pre>
 
+* We use django-compressor to compress javascript in the html file
+
+<pre>
+(venv)sriram@ubuntu:/space/venv$ pip install django_compressor
+</pre>
+
+* We use pytz to infer the client's timezone
+<pre>
+(venv)sriram@ubuntu:/space/venv/mocking-bird$ pip install pytz
+</pre>
+
 ## Others
 
 * Redis
