@@ -1,5 +1,6 @@
 * Install virtualenv
-    ``sriram@ubuntu:/space$ sudo pip install virtualenv
+
+``sriram@ubuntu:/space$ sudo pip install virtualenv
 [sudo] password for sriram: 
 Downloading/unpacking virtualenv
   Running setup.py egg_info for package virtualenv
