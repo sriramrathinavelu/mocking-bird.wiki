@@ -4,6 +4,10 @@ This covers setting up the workstation for Debian based machine like ubuntu.
 
 * Apache Cassandra
 
+### Install Apache Cassandra
+
+
+
 ## Setting Up Python Components
 
 * Install virtualenv
@@ -78,6 +82,11 @@ sriram@ubuntu:/space/venv$ source bin/activate
 * We use pytz to infer the client's timezone
 <pre>
 (venv)sriram@ubuntu:/space/venv/mocking-bird$ pip install pytz
+</pre>
+
+* CQLSH - Cassandra Query Language client
+<pre>
+(venv)sriram@ubuntu:/space/venv/mocking-bird$ pip install cqlsh
 </pre>
 
 ## Others
