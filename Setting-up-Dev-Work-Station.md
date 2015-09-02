@@ -6,6 +6,22 @@ This covers setting up the workstation for Debian based machine like ubuntu.
 
 ### Install Apache Cassandra
 
+* Install OpenJDK 7
+
+<pre>
+sudo apt-get install openjdk-7-jre
+sudo apt-get install openjdk-7-jdk
+</pre>
+
+* Check if java is installed correctly using command
+
+<pre>
+java -version
+</pre>
+
+* For developmental setup download Datastax Cassandra Community Edition or even Apache Cassandra should suffice
+
+* After installation check if cqlsh connects to your cluster
 
 
 ## Setting Up Python Components
@@ -16,6 +32,7 @@ This covers setting up the workstation for Debian based machine like ubuntu.
 sriram@ubuntu:/space$ sudo pip install virtualenv
 </pre>
 
+Note: If pip is not installed in the machine, install pip using the command <pre>sudo apt-get install python-pip</pre>
 
 * Create a virtual environment
 
@@ -93,10 +110,25 @@ sriram@ubuntu:/space/venv$ source bin/activate
 
 * Redis
 
+<pre>
+sudo apt-get install redis-server
+</pre>
+
+After installation check if redis works using the command
+
+<pre>
+redis-cli PING
+</pre>
+
+and expect the output <pre>PONG</pre>
+
+
 ## Check out the code
 
 <pre>
 (venv)sriram@ubuntu:/space/venv$ git clone git@github.com:sriramrathinavelu/mocking-bird.git
 </pre>
 
+## Setting up DataStax Cassandra Enterprise Edition
 
+* Follow the link "http://docs.datastax.com/en/datastax_enterprise/4.7/datastax_enterprise/install/installDEBdse.html"
