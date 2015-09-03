@@ -39,7 +39,11 @@ sudo apt-get install python-dev
 sriram@ubuntu:/space$ sudo pip install virtualenv
 </pre>
 
-Note: If pip is not installed in the machine, install pip using the command <pre>sudo apt-get install python-pip</pre> . This will install a old version of pip. Please update it to the latest pip version with command <pre>
+Note: If pip is not installed in the machine, install pip using the command <pre>sudo apt-get install python-pip</pre> . This will install a old version of pip. Please update it to the latest pip version with command 
+
+<pre>
+pip install --upgrade pip
+</pre>
 
 * Create a virtual environment
 
