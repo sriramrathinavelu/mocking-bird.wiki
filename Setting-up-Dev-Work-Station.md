@@ -24,7 +24,14 @@ java -version
 * After installation check if cqlsh connects to your cluster
 
 
-## Setting Up Python Components
+## Setting Up Environment
+
+* Install Python Dev
+
+<pre>
+sudo apt-get install python-dev
+</pre>
+
 
 * Install virtualenv
 
@@ -32,7 +39,7 @@ java -version
 sriram@ubuntu:/space$ sudo pip install virtualenv
 </pre>
 
-Note: If pip is not installed in the machine, install pip using the command <pre>sudo apt-get install python-pip</pre>
+Note: If pip is not installed in the machine, install pip using the command <pre>sudo apt-get install python-pip</pre> . This will install a old version of pip. Please update it to the latest pip version with command <pre>
 
 * Create a virtual environment
 
@@ -47,6 +54,31 @@ sriram@ubuntu:/space$ cd venv/
 sriram@ubuntu:/space/venv$ source bin/activate
 (venv)sriram@ubuntu:/space/venv$ 
 </pre>
+
+## Check out the code
+
+<pre>
+(venv)sriram@ubuntu:/space/venv$ git clone git@github.com:sriramrathinavelu/mocking-bird.git
+</pre>
+
+If you get an error "git command not found" please install git using the command <pre>sudo apt-get install git</pre>
+
+If you get a permission denied error, you will have to generate public keys and update the github ssh keys or clone your own repository. you can find help on this topic online
+
+## Installing Python Components
+
+You can either install it the easier way or if you feel like you are having lot of time to spend on installation feel free to install it the normal way. 
+
+### Easier way
+
+* You can install all of the python components with a single command
+
+<pre>
+$ cd mocking-bird
+$ pip install -r requirements.txt
+</pre>
+
+### Normal way
 
 * Install Django (You can also specify the version of django as `pip install django==1.8.4`)
 
@@ -122,11 +154,33 @@ redis-cli PING
 
 and expect the output <pre>PONG</pre>
 
+## Preparing to Launch
 
-## Check out the code
+* Please run devSetup.sh in mocking-bird folder to prepare the environment
 
 <pre>
-(venv)sriram@ubuntu:/space/venv$ git clone git@github.com:sriramrathinavelu/mocking-bird.git
+./devSetup.sh
+</pre>
+
+This should create a file by name bashenv.inc in the same directory
+
+* If the database is in a clean state, then we need to create our models in the database. 
+
+<pre>
+python manage.py syncdb
+python manage.py sync_cassandra
+</pre>
+
+* You can start the development server using the command
+
+<pre>
+python manage.py runserver
+</pre>
+
+This typically listens only to the loopback interface. If you want to expose it to the network use
+
+<pre>
+python manage.py runserver 0.0.0.0:8000
 </pre>
 
 ## Setting up DataStax Cassandra Enterprise Edition
