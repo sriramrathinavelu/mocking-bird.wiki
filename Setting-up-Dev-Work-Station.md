@@ -165,7 +165,9 @@ and expect the output <pre>PONG</pre>
 * Please run devSetup.sh in mocking-bird folder to prepare the environment
 
 <pre>
-./devSetup.sh
+$ cd mocking-bird
+$ ./devSetup.sh
+$ source ~/.bashrc
 </pre>
 
 This should create a file by name bashenv.inc in the same directory
@@ -239,7 +241,32 @@ You should be able to access the UI from the URL
 
 These are the production settings. If you are looking to just set up a development environment you can ignore these instructions
 
+* Install nginx
 
+<pre>
+sudo apt-get install nginx
+</pre>
+
+* Please run prodSetup.sh in mocking-bird folder to prepare the environment
+
+<pre>
+$ cd mocking-bird
+$ ./prodSetup.sh
+$ source ~/.bashrc
+</pre>
+
+* Set up nginx by symlinking it's config file
+
+$ sudo ln -s $MOCKINGBIRDPATH/mockingsite/mockingsite_nginx.conf /etc/nginx/sites-enabled/
+
+* Start nginx server
+
+$ sudo /etc/init.d/nginx start
+
+* Start supervisord from mockingsite folder
+
+$ cd mockingsite
+$ supervisord
 
 ## Setting up DataStax Cassandra Enterprise Edition
 
