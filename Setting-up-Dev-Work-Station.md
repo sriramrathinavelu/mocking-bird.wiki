@@ -61,6 +61,8 @@ sriram@ubuntu:/space/venv$ source bin/activate
 
 ## Check out the code
 
+> Make sure you check out the code while you are in the virtual base directory.
+
 <pre>
 (venv)sriram@ubuntu:/space/venv$ git clone git@github.com:sriramrathinavelu/mocking-bird.git
 </pre>
@@ -186,6 +188,58 @@ This typically listens only to the loopback interface. If you want to expose it 
 <pre>
 python manage.py runserver 0.0.0.0:8000
 </pre>
+
+## Npm
+
+Npm is a package manager and has many utilities for making development easier. We use it mainly to build, minify, compress files like sass javascript and html. But we need nodejs before we could install npm.
+
+* Install nodejs
+
+<pre>
+$ sudo apt-get install nodejs
+</pre>
+
+* This installs nodejs but npm expects the command node to execute nodeJs. So we create a symlink that points nodejs to node
+
+<pre>
+$ sudo ln -s /usr/bin/nodejs /usr/bin/node
+</pre>
+
+* Install npm
+
+<pre>
+$ curl -L --insecure https://www.npmjs.org/install.sh | bash
+</pre>
+
+Note: With npm installed you can update nodejs to the latest version using the commands
+<pre>
+sudo npm cache clean -f
+sudo npm install -g n
+sudo n stable
+</pre>
+
+* Install gulp and it's components
+
+<pre>
+$ sudo npm install gulp -g
+$ sudo npm install node-sass -g
+$ sudo npm install -g browser-sync --save-dev
+</pre>
+
+* Build
+
+<pre>
+$ cd mockingsite
+$ gulp run
+</pre>
+
+You should be able to access the UI from the URL
+
+## Uwsgi and Nginix
+
+These are the production settings. If you are looking to just set up a development environment you can ignore these instructions
+
+
 
 ## Setting up DataStax Cassandra Enterprise Edition
 
