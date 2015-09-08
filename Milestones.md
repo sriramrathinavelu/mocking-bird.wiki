@@ -1,9 +1,3 @@
-## Aim
-* End user can register and take test.
-* He will have three companies and two positions to choose from.
-* There will be 10 * 6 = 60 questions
-* He can have unlimited tests (three questions for each test)
-
 ## Modifications Needed
 * Change to "Quick Test" and "Advanced Test" (__DONE__)
 * Advanced test page design (parameters: number of questions, start date time and end date time) (__DONE__) (Need Comments)
@@ -23,7 +17,9 @@
 * Autocomplete combo box for companies (__DONE__)
 
 ## Backlog
-* E-mail notifications when a test or result is due/available
+* Default test name uses UTC time
+* template inheritance for test related html pages (__DONE__)
+* E-mail notifications when a test or result is due/available (__DONE__)
 * Get started page
 * Terms and conditions only once to be shown to user
 * Up vote, Down vote and favorite buttons for quick test (__DONE__)
@@ -34,15 +30,15 @@
 * Prompt for username somehow when a user logs in through facebook
 * Searching by test name in (history/saved/scheduled)
 * Permissions for Mentors (partly __DONE__. Integration with LinkedIn remains)
-* Permissions for Admin Page
+* Permissions for Admin Page (__DONE__)
 * Moderators audit
-* test defaults at Company/position Level
+* test defaults at Company/position Level (__DONE__)
 * Users can rate mentors
-* Option to evaluate in history page
+* Option to evaluate in history page (__DONE__)
 
 ## Backend Backlog
-* Clean up workspace and options to build css, js and minify images
-* All date time should be stored as UTC in the database
+* Clean up workspace and options to build css, js and minify images (__DONE__)
+* All date time should be stored as UTC in the database (__DONE__)
 
 ## Shelved
 * Brokerage a phone interview
