@@ -247,6 +247,18 @@ These are the production settings. If you are looking to just set up a developme
 sudo apt-get install nginx
 </pre>
 
+Note: this will install a old version of nginx, so we need to update it to the version>1.5 for websockets to work. Since the debian stable distribution doesn't support nginx > 1.5 now, we will use debian backports to move to a newer version
+
+* Updating Nginx
+
+<pre>
+$ echo "deb http://ftp.de.debian.org/debian/ wheezy-backports main contrib non-free" >> /etc/apt/sources.list
+$ sudo aptitude update
+$ sudo aptitude -t wheezy-backports install nginx
+</pre>
+
+Note: After upgrading make sure nginx has a version > 1.5
+
 * Please run prodSetup.sh in mocking-bird folder to prepare the environment
 
 <pre>
