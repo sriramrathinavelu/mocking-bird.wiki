@@ -17,6 +17,8 @@
 * Autocomplete combo box for companies (__DONE__)
 
 ## Backlog
+* Pagination error when clicking 9th page in History 
+* paging needs to be looked at for layouts (__DONE__)
 * mentor submits alternate right answer
 * Default test name uses UTC time
 * template inheritance for test related html pages (__DONE__)
