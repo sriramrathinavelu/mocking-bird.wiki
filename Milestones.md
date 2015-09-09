@@ -17,6 +17,7 @@
 * Autocomplete combo box for companies (__DONE__)
 
 ## Backlog
+* mentor submits alternate right answer
 * Default test name uses UTC time
 * template inheritance for test related html pages (__DONE__)
 * E-mail notifications when a test or result is due/available (__DONE__)
