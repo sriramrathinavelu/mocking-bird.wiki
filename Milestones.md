@@ -17,6 +17,7 @@
 * Autocomplete combo box for companies (__DONE__)
 
 ## Backlog
+* Edit question broken in admin page
 * Use highlight.js in the test page
 * time to solve not an advanced field in moderate question
 * Pagination error when clicking 9th page in History 
