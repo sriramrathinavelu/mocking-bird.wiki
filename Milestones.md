@@ -17,6 +17,7 @@
 * Autocomplete combo box for companies (__DONE__)
 
 ## Backlog
+* time to solve not an advanced field in moderate question
 * Pagination error when clicking 9th page in History 
 * paging needs to be looked at for layouts (__DONE__)
 * mentor submits alternate right answer
