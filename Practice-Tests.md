@@ -19,3 +19,22 @@ Users can login and practice interview questions for companies. There answers ca
 * New questions meant for practice can be added to the table raw_practice_questions
 * If moderators can't find answer for raw_questions, they can edit the question and push it to raw_practice_questions
 * practice_questions still has to be accepted by a moderator to be added to questions table
+* Each user will be assigned to one of the two divisions and all practice questions and questions in general will be assigned to one of the two divisions. If a question is added directly by the moderator it is added to both the divisions. If a question is added via practice questions it is added to the division it was not in the practice mode.
+
+### Database Design
+* Raw Practice Question (Only important fields)
++ Company Name
++ Position Name
++ Question
++ Division (1/2)
++ Answer
++ Comments
++ Reputation
++ Difficulty
+
+* Practice Question
++ Company Name
++ Position Name
++ Question
++ Division (1/2)
++ difficulty
