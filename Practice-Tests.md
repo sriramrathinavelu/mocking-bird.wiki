@@ -1,6 +1,6 @@
 ### Aim
 
-Users can login and practice interview questions for companies. There answers can be upvoted/downvoted by other users. 
+Users can login and practice interview questions for companies. There answers can be upvoted/downvoted by other users. Users can optionally add comments and suggest edits to the answer.
 
 ### Working
 * In the home screen after selecting company and position, along with begin test and quick test a third option to practice would be shown
