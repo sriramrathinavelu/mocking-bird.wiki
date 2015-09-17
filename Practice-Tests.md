@@ -22,7 +22,7 @@ Users can login and practice interview questions for companies. There answers ca
 * Each user will be assigned to one of the two divisions and all practice questions and questions in general will be assigned to one of the two divisions. If a question is added directly by the moderator it is added to both the divisions. If a question is added via practice questions it is added to the division it was not in the practice mode.
 
 ### Database Design
-* Raw Practice Question (Only important fields)
+#### Raw Practice Question (Only important fields)
 + Company Name
 + Position Name
 + Question
@@ -32,7 +32,7 @@ Users can login and practice interview questions for companies. There answers ca
 + Reputation
 + Difficulty
 
-* Practice Question
+#### Practice Question
 + Company Name
 + Position Name
 + Question
