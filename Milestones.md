@@ -17,6 +17,7 @@
 * Autocomplete combo box for companies (__DONE__)
 
 ## Backlog
+* Audit moderate questions
 * Adding image when moderating question
 * Edit question broken in admin page
 * Use highlight.js in the test page
